@@ -1,6 +1,6 @@
 # Welcome to the CMfind wiki!
 
-CMfind is a program that will *hopefully* make finding [Conceptual Metaphors](https://en.wikipedia.org/wiki/Conceptual_metaphor) (CM) in plain text files more efficient. Possible use cases are academic work in Cognitive Linguistics (CogLing), embodied cognition, aesthetics, and computer science, specifically [Natural Language Processing](https://en.wikipedia.org/wiki/Natural_language_processing) (NLP)).
+CMfind is a program that will *hopefully* make finding [Conceptual Metaphors](https://en.wikipedia.org/wiki/Conceptual_metaphor) (CM) in plain text files more efficient. Possible use cases are academic work in [Cognitive Linguistics](https://en.wikipedia.org/wiki/Cognitive_linguistics) (CogLing), embodied cognition, aesthetics, and computer science, specifically [Natural Language Processing](https://en.wikipedia.org/wiki/Natural_language_processing) (NLP)).
 
 The project began as a capstone research course to employ my recent education in CogLing. The scope of this project is to investigate the current state of automated CM search tools. There is existing software to assist in finding arbitrary phrases (Lawrence Anthony's AntConc, etc), and even some metaphors (see links below), but currently nothing is available for the subset of CMs (if CMs are indeed this and not a superset of all metaphors, but I digress).
 
