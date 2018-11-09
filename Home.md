@@ -42,7 +42,7 @@ This find from Carnegie Mellon University will be used for some of the next phas
 
 ### References / Source code
 
-+http://www.laurenceanthony.net/software/antconc/
++ http://www.laurenceanthony.net/software/antconc/
 
 + Bird, Steven, Edward Loper and Ewan Klein (2009).
 Natural Language Processing with Python.  O'Reilly Media Inc.
