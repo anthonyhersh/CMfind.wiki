@@ -12,9 +12,9 @@ Since this was expected, I quickly began a search to find any existing software 
 4. I am a Google fanboy
 5. If successful, this software can easily be exported to a website (I already own AnthonyHersh.org through Google domains and can use Google sites for free) or Android app. (I will likely never learn how to create native PC/Mac software the way SaaS seems to be going)
 6. It allows me to eventually publish the software under Creative Commons or MIT license for the Open Source community to freely use
-7. The Little Red Hen Lab (CITE), which uses FrameNET, will be working on metaphor detection for the 2019 Google Summer of Code
+7. The [Little Red Hen Lab](http://www.redhenlab.org/), which uses [FrameNET](https://framenet.icsi.berkeley.edu/fndrupal/), will be working on metaphor detection for the 2019 [Google Summer of Code](https://summerofcode.withgoogle.com/)
 
-In addition to GCP, I found the Natural Language Toolkit (NLTK), which is "a suite of open source Python modules, data sets, and tutorials supporting research and development in Natural Language Processing."  I also found https://github.com/NLPAssignment/metaphor-detection and https://github.com/chandantr/metaphor-detection, which look like possible candidates for a foundation or inspiration for CMfind. They automate a limited type of metaphor (only Noun-Noun types for the latter source), but should be sufficient as a proof of concept.
+In addition to GCP, I found the [Natural Language Toolkit](https://github.com/nltk/nltk) (NLTK), which is "a suite of open source Python modules, data sets, and tutorials supporting research and development in Natural Language Processing."  I also found https://github.com/NLPAssignment/metaphor-detection and https://github.com/chandantr/metaphor-detection, which look like possible candidates for a foundation or inspiration for CMfind. They automate a limited type of metaphor (only Noun-Noun types for the latter source), but should be sufficient as a proof of concept.
 
 At this point, I know that if it *can* work in principle, I personally have a roadmap to achieve it. All I have to do is learn how to program, in python, in a Linux environment, and utilize cutting edge Machine Learning (ML) / Deep Learning algorithms. As of this edit (November 2018) I know some python and environment best practices and can slap together some scripts and do some debugging.
 
@@ -54,6 +54,8 @@ Natural Language Processing with Python.  O'Reilly Media Inc.
 + https://pdfs.semanticscholar.org/f708/ad5789b721ab534d0341a762a6d8572e9de7.pdf
 
 + https://cloud.google.com/natural-language/
+
++ https://github.com/nltk/nltk
 
 + https://nlp.stanford.edu/software/lex-parser.shtml
 
