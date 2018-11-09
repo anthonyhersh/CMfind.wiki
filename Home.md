@@ -1,4 +1,4 @@
-#Welcome to the CMfind wiki!
+# Welcome to the CMfind wiki!
 
 CMfind is a program that will *hopefully* make finding [Conceptual Metaphors](https://en.wikipedia.org/wiki/Conceptual_metaphor) (CM) in plain text files more efficient. Possible use cases are academic work in Cognitive Linguistics (CogLing), embodied cognition, aesthetics, and computer science, specifically [Natural Language Processing](https://en.wikipedia.org/wiki/Natural_language_processing) (NLP)).
 
@@ -18,19 +18,19 @@ In addition to GCP, I found the Natural Language Toolkit (NLTK), which is "a sui
 
 At this point, I know that if it *can* work in principle, I personally have a roadmap to achieve it. All I have to do is learn how to program, in python, in a Linux environment, and utilize cutting edge Machine Learning (ML) / Deep Learning algorithms. As of this edit (November 2018) I know some python and environment best practices and can slap together some scripts and do some debugging.
 
-###Linux
+### Linux
 
 I had some previous experience with Linux command line interface (CLI) and bash scripting. Bash is the default language for Ubuntu, my chosen Linux distribution. This choice allowed me to utilize a Linux Virtual Machine (VM) and Raspberry Pi to practice with. To shake the rust off my Linux skills I made my Raspberry Pi computer into a home DNS server. Domain Name Service is a protocol that I was already familiar with, so this made getting comfortable with the CLI and bash much easier than it would have otherwise been.
 
-###Python
+### Python
 
 I had recently just begun learning Python at CWRU using the book "Automate the Boring Stuff with Python" by Al Sweigart. This was also recommended by the [r/learnpython](https://www.reddit.com/r/learnpython) and [r/python](https://www.reddit.com/r/python) forums. I was able to get about halfway through the book during this project, which has OK news and not-OK news. The OK news is I might know enough to confidently say this software can be written and can be used by others. The not-OK news is that I can't say with confidence that it will work as intended, or that it will make CM searches more efficient. This is fine because the scope of the course was only to establish a quasi proof-of-concept, and making it actually work is more of a Masters / PhD level project, and sort of a Computer Science project more than a CogLing project.
 
-###Google NLP Capabilities
+### Google NLP Capabilities
 
 Currently Google Cloud NLP can perform sentiment analysis (positive/negative) and category analysis. This was tested with snippets from Chapter 28 of The Lotus Sutra on [Google's web-based NLP teaser](https://cloud.google.com/natural-language/). Unfortunately, metaphors are not one of the categories, (there's are literal) so unless I create a new algorithm for Google, I had to find something else to perform the actual parsing of metaphors from text. 
 
-###A Wild Metaphor has been Spotted
+### A Wild Metaphor has been Spotted
  
 The Stanford Lexical Parser and Metaphor detection extensions were eventually found and utilized. The output for Ch. 28 of the Lotus Sutra using these tools can be seen at [my Youtube page](https://www.youtube.com/watch?v=oziz8hqaLKU). There you will see for yourself how limited this solution is. Future work may actually make this a useful tool, such as adding the following:
 
@@ -40,27 +40,27 @@ This find from Carnegie Mellon University will be used for some of the next phas
 
 ***
 
-###References / Source code
+### References / Source code
 
 +http://www.laurenceanthony.net/software/antconc/
 
-+Bird, Steven, Edward Loper and Ewan Klein (2009).
++ Bird, Steven, Edward Loper and Ewan Klein (2009).
 Natural Language Processing with Python.  O'Reilly Media Inc.
 
-+http://www.aclweb.org/anthology/W17-4906
++ http://www.aclweb.org/anthology/W17-4906
 
-+http://www.aclweb.org/anthology/W18-0912
++ http://www.aclweb.org/anthology/W18-0912
 
-+https://pdfs.semanticscholar.org/f708/ad5789b721ab534d0341a762a6d8572e9de7.pdf
++ https://pdfs.semanticscholar.org/f708/ad5789b721ab534d0341a762a6d8572e9de7.pdf
 
-+https://cloud.google.com/natural-language/
++ https://cloud.google.com/natural-language/
 
-+https://nlp.stanford.edu/software/lex-parser.shtml
++ https://nlp.stanford.edu/software/lex-parser.shtml
 
-+https://github.com/chandantr/metaphor-detection
++ https://github.com/chandantr/metaphor-detection
 
-+https://github.com/NLPAssignment/metaphor-detection
++ https://github.com/NLPAssignment/metaphor-detection
 
-+https://github.com/RedHenLab/NLP
++ https://github.com/RedHenLab/NLP
 
-+http://www.redhenlab.org/home/the-cognitive-core-research-topics-in-red-hen/the-barnyard/update-the-framenet-tagger-to-open-sesame
++ http://www.redhenlab.org/home/the-cognitive-core-research-topics-in-red-hen/the-barnyard/update-the-framenet-tagger-to-open-sesame
